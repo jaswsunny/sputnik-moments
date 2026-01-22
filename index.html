@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sputnik Moments</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Sputnik Moments</h1>
+    <p class="tagline">Every time the world woke up to a new reality</p>
+    <div class="definition">
+      <p>A <strong>Sputnik moment</strong> occurs when a nation suddenly discovers a rival has leapt ahead in a critical technology—shattering assumptions of supremacy and triggering urgent mobilization. The term captures the peculiar vertigo of geopolitical competition: the realization that the future may belong to someone else.</p>
+      <blockquote>
+        "Now, somehow, in some new way, the sky seemed almost alien. I also remember the profound shock of realizing that it might be possible for another nation to achieve technological superiority over this great country of ours."
+        <cite>— Senator Lyndon B. Johnson</cite>
+      </blockquote>
+    </div>
+  </header>
+
+  <main>
+    <div class="timeline" id="timeline">
+      <!-- Timeline items will be injected by JavaScript -->
+    </div>
+  </main>
+
+  <div class="scroll-hint">Scroll to explore</div>
+
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <div class="modal-content" id="modal-content">
+        <!-- Modal content will be injected by JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>A catalogue of moments when nations realized they were falling behind.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
